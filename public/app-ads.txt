@@ -4,6 +4,9 @@ OWNERDOMAIN=specdrivengames.com
 # Google AdMob
 google.com, pub-7628761325825840, DIRECT, f08c47fec0942fa0
 
+# Liftoff Monetize (Vungle) via AdMob bidding, 2026-12-01
+vungle.com, 6b0e57242fe43182791c8b6f, DIRECT, c107d686becd2d77
+
 # Unity Ads via AdMob bidding: list from the Unity Monetization dashboard, 2026-11-11
 unity.com, 148471880, DIRECT, 96cabb5fbdde37a7
 adwmg.com, 159512, RESELLER, c9688a22012618e7
