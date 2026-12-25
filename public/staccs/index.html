@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>STACCS • Local card table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div id="brand"></div>
+    <button id="mode" data-ui="setup"></button>
+    <nav>
+      <button data-ui="log" aria-label="Move history" title="Move history"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v6l4 2"/></svg></button>
+      <button data-ui="help" aria-label="How to play"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><path d="M9 9a3 3 0 1 1 4.3 2.7Q12 12 12 14m0 3v.1"/></svg><span>How to play</span></button>
+      <button class="white" data-ui="setup" aria-label="New game"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg><span>New game</span></button>
+    </nav>
+  </header>
+  <section id="seats" aria-label="Players"></section>
+  <main aria-label="The STACC">
+    <div id="rail"><button id="deck" data-act="draw"></button><button id="discard"></button></div>
+    <div id="field"><svg id="board" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Playing surface"></svg></div>
+    <div id="zoom">
+      <button data-ui="plus" aria-label="Zoom in">+</button>
+      <button data-ui="fit" aria-label="Fit table" title="Fit table"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+      <button data-ui="minus" aria-label="Zoom out">−</button>
+    </div>
+    <div id="notice"></div>
+  </main>
+  <section id="tray">
+    <div id="status" aria-live="polite"></div>
+    <div id="hand"></div>
+    <div id="handInfo"></div>
+  </section>
+  <dialog id="modal"></dialog>
+  <script src="engine.js"></script>
+  <script src="art.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

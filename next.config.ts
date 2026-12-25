@@ -25,6 +25,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/privacy-policy", destination: "/privacy", permanent: true },
       { source: "/terms-of-use", destination: "/terms", permanent: true },
+      { source: "/staccs", destination: "/staccs/index.html", permanent: false },
     ];
   },
 
@@ -45,6 +46,7 @@ const nextConfig: NextConfig = {
    */
   async rewrites() {
     return [
+      { source: "/staccs/privacy", destination: "/staccs/privacy.html" },
       /**
        * Beast Tamer Arena marketing pages: static HTML in
        * `public/beast-tamer-arena/`, one `index.html` per directory. Next does

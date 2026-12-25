@@ -168,6 +168,16 @@ export default function GamesPage() {
             is our free monster-taming RPG for Android: collect creatures,
             battle in 3D arenas and take on bosses.
           </p>
+          <p className="text-dim text-sm leading-relaxed">
+            <a href="/staccs/index.html" className="text-accent underline">
+              Play STACCS V2
+            </a>{" "}
+            in your browser. Stack matching cards in four modes with solo and
+            local pass-and-play. {" "}
+            <a href="/staccs/privacy" className="text-accent underline">
+              STACCS privacy policy
+            </a>
+          </p>
         </section>
 
         <AdSlot placement="guide" />
