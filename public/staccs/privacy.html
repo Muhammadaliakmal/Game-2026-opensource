@@ -43,7 +43,7 @@
         (<code>com.specdrivengames.staccs</code>) and the STACCS browser game.
       </p>
       <p><strong>Operator</strong> Devagentik</p>
-      <p><strong>Privacy contact</strong> <a href="mailto:akmalaziz575@gmail.com">akmalaziz575@gmail.com</a></p>
+      <p><strong>Privacy contact</strong> <a href="mailto:azizakmal575@gmail.com">azizakmal575@gmail.com</a></p>
       <p><strong>Effective date</strong> 25 December 2026</p>
       <h2>Android local play</h2>
       <p>
@@ -55,7 +55,24 @@
         recent attempted ad break.
       </p>
       <p>
-        STACCS stores the local match files without app-level encryption.
+        STACCS does not encrypt its local match files. Settings and the ad-break
+        timestamp stay on the device until replaced or cleared. Android may
+        include the app’s files and preferences in cloud backup or device
+        transfer, depending on your device and settings.
+      </p>
+      <h2>Android progress and spoken cues</h2>
+      <p>
+        In Android versions with device progress, STACCS keeps an XP total and
+        records of XP awards on the device, with a recovery copy. The records
+        prevent duplicate awards and remain until you clear app storage.
+        Android backup and transfer can affect what copies remain.
+      </p>
+      <p>
+        In Android versions with spoken cues, STACCS sends fixed game phrases,
+        the game language and the playback volume to the device’s
+        text-to-speech engine. The app chooses an installed voice that supports
+        offline playback. The engine is supplied by Android or another app on
+        your device. STACCS does not record your voice or request voice downloads.
       </p>
       <h2>Browser play</h2>
       <p>
@@ -87,20 +104,21 @@
         that session.
       </p>
       <p>
-        If you choose 18 or older, the app uses Google’s User Messaging Platform
-        to check which privacy choices apply. Google’s consent SDK can take
-        earlier choices into account. When ads are eligible, Google Mobile Ads
-        may load an interstitial in advance. It can appear when you choose Again
-        after a final result in a local game with one human player. STACCS does
-        not show interstitials in shared games or Wi-Fi duels.
+        If you choose 18 or older, the app contacts Google through its User
+        Messaging Platform to check which privacy choices apply and show a form
+        when required. Google’s consent SDK can store privacy choices and use
+        them on later visits. When ads are eligible, Google Mobile Ads may load
+        an interstitial in advance. It can appear when you choose Again after a
+        final result in a local game with one human player. STACCS does not show
+        interstitials in shared games or Wi-Fi duels.
       </p>
       <p>
         Google describes its Mobile Ads SDK as collecting and sharing IP
         addresses that may be used to estimate general location, interactions,
-        diagnostics and device identifiers such as Android Advertising ID and
-        App Set ID. Google describes advertising, analytics and fraud prevention
-        as purposes and says that data collected by the Ads SDK is encrypted in
-        transit.
+        diagnostics such as crash logs, and device or account identifiers.
+        Examples include the Android Advertising ID and App Set ID. Google
+        describes advertising, analytics and fraud prevention as purposes and
+        says that data collected by the Ads SDK is encrypted in transit.
       </p>
       <p>
         When available, open Privacy options on the home screen to review or
@@ -127,7 +145,8 @@
       <p>
         To remove the local copy of your STACCS data, clear the app's storage
         in Android Settings. Android backup settings can affect whether a
-        separate copy remains. Use <a href="https://myadcenter.google.com/">Google My Ad Center</a>
+        separate copy remains. Clearing app storage does not send a deletion
+        request to an ad provider. Use <a href="https://myadcenter.google.com/">Google My Ad Center</a>
         to manage Google advertising preferences.
       </p>
     </main>
